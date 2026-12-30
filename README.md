@@ -2,10 +2,9 @@
   <h1>🌊 Gamificação na Educação: Ondulatória no Scratch</h1>
   <p><b>Protótipo interativo e gamificado para o ensino de Ondulatória através de perguntas, resumos e ranking</b></p>
   
-  <img src="https://img.shields.io/badge/FEBRACE-2022%20(Destaque%20UF)-E11D48?style=for-the-badge" alt="FEBRACE 2022 Destaque UF" />
-  <img src="https://img.shields.io/badge/Fecinc-Finalista-7C3AED?style=for-the-badge" alt="Finalista Fecinc" />
-  <img src="https://img.shields.io/badge/Plataforma-Scratch-F59E0B?style=for-the-badge&logo=scratch&logoColor=white" alt="Scratch" />
-  <img src="https://img.shields.io/badge/Área-106%20Física-2563EB?style=for-the-badge" alt="106 Física" />
+  <a href="https://febrace.org.br/noticias/estudantes-do-espirito-santo-se-destacam-na-febrace-2022/" target="_blank"><img src="https://img.shields.io/badge/FEBRACE-2022%20(Destaque%20UF)-E11D48?style=for-the-badge" alt="FEBRACE 2022 Destaque UF" />   <img src="https://img.shields.io/badge/Fecinc-Finalista-7C3AED?style=for-the-badge" alt="Finalista Fecinc" /> </a>
+  <img src="https://img.shields.io/badge/Plataforma-Scratch-F59E0B?style=for-the-badge&logo=scratch&logoColor=white" alt="Scratch" /> 
+ <img src="https://img.shields.io/badge/Área-106%20Física-2563EB?style=for-the-badge" alt="106 Física" /> 
 
   <br><br>
 
